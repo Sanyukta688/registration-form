@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel = "stylesheet" href = "./style.css">
+</head>
+<body>
+    <div class = "container">
+        <h2>Registration Form</h2>
+
+        <form id = "registrationForm">
+            <label for = "name"><b>Name:</b></label>
+            <input type = "text" id = "name" placeholder = "Enter your Name">
+            <small id = "nameError"></small>
+
+            <label for = "email"><b>Email:</b></label>
+            <input type = "email" id = "email" placeholder = "Enter your Email">
+            <small id = "emailError"></small>
+
+            <label for = "password"><b>Password:</b></label>
+            <input type = "password" id = "password" placeholder = "Enter your Password">
+            <small id = "passwordError"></small>
+
+            <label for = "confirmPassword"><b>Confirm Password:</b></label>
+            <input type = "password" id = "confirmPassword" placeholder = "Confirm your Password">
+            <small id = "confirmPasswordError"></small>
+            <br>
+            <br>
+            <button type = "submit"><b>Register</b></button>
+        </form>
+    </div>
+
+    <script src = "./script.js"></script>
+</body>
+</html>
